@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; frame-src https://script.google.com https://*.googleusercontent.com; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12303F">
+<meta name="apple-mobile-web-app-title" content="Ocak">
+<title>Ocak</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="simge-192.png">
+<link rel="apple-touch-icon" href="simge-180.png">
+<link rel="stylesheet" href="ocak.css">
+</head>
+<body>
+<main id="ekle" class="orta" hidden>
+  <img src="simge-192.png" width="72" height="72" alt="">
+  <h1>Ocak</h1>
+  <p>Önce ana ekrana ekleyin.</p>
+  <ol>
+    <li>Safari'de <b>Paylaş</b>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> düğmesine basın.</li>
+    <li><b>Ana Ekrana Ekle</b> deyin.</li>
+    <li>Ana ekrandaki <b>Ocak</b> simgesini açın.</li>
+  </ol>
+</main>
+
+<main id="kur" class="orta" hidden>
+  <img src="simge-192.png" width="72" height="72" alt="">
+  <h1>Ocak</h1>
+  <form id="form" novalidate>
+    <label for="bag">Kat bağlantısı</label>
+    <input id="bag" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="hata">
+    <label for="kod">Personel kodu</label>
+    <input id="kod" type="text" inputmode="numeric" autocomplete="off" maxlength="12" aria-describedby="hata">
+    <p id="hata" class="hata" role="alert"></p>
+    <button id="ac" type="submit">Bildirimleri aç</button>
+    <button id="vaz" type="button" class="ikincil" hidden>Vazgeç</button>
+  </form>
+</main>
+
+<div id="ocak" hidden>
+  <header>
+    <button id="ayar" type="button"><span id="kim">Ocak</span></button>
+    <button id="zil" type="button"></button>
+    <a id="safari" target="_blank" rel="noopener">Safari'de aç</a>
+  </header>
+  <iframe id="cerceve" title="Ocak" allow="camera; clipboard-write; accelerometer; gyroscope; fullscreen"></iframe>
+</div>
+<script src="ocak.js"></script>
+</body>
+</html>
